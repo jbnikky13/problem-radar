@@ -1,6 +1,6 @@
 # Problem Radar — Validation Plan
 
-Generated: 2026-11-30T20:19:23.363587+00:00
+Generated: 2026-11-30T21:39:17.019602+00:00
 
 The goal is to validate a business, not merely rank complaints.
 
