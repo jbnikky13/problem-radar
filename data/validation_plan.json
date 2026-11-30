@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T16:20:21.781593+00:00",
+  "generated_at": "2026-11-30T20:19:23.363587+00:00",
   "plans": [
     {
       "id": "PR-001",
-      "problem": "Navy Fake Recruitment Notice 2026",
+      "problem": "Notice Navy Fake Recruitment 2026",
       "category": "security",
       "priority": 0.772,
       "research_tasks": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "PR-002",
-      "problem": "Traffic Over Frsc Offence Fake",
+      "problem": "Over Traffic Frsc Warns Fake",
       "category": "security",
       "priority": 0.555,
       "research_tasks": [
@@ -91,7 +91,7 @@
     },
     {
       "id": "PR-003",
-      "problem": "Fraud Nigerians Newspapers Punch Unveil",
+      "problem": "Nigerians Fraud Punch Newspapers Police",
       "category": "security",
       "priority": 0.496,
       "research_tasks": [
@@ -113,7 +113,7 @@
     },
     {
       "id": "PR-004",
-      "problem": "Package Fij Ems Expensive Months",
+      "problem": "Fij Ems Expensive Package Delivers",
       "category": "logistics",
       "priority": 0.496,
       "research_tasks": [
@@ -135,7 +135,7 @@
     },
     {
       "id": "PR-005",
-      "problem": "Suspected Toothpaste Counterfeit Nafdac Nigerians",
+      "problem": "Suspected Nigerians Counterfeit Alerts Toothpaste",
       "category": "payments",
       "priority": 0.496,
       "research_tasks": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "PR-022",
-      "problem": "Sleeve Gastric Surgery Considering Bariatric",
+      "problem": "Mini Considering Gastric Surgery Bypass",
       "category": "housing",
       "priority": 0.459,
       "research_tasks": [
@@ -201,7 +201,7 @@
     },
     {
       "id": "PR-019",
-      "problem": "Refining Revolution Monopoly World Jazeera",
+      "problem": "Revolution Refining Monopoly World Jazeera",
       "category": "other",
       "priority": 0.452,
       "research_tasks": [
@@ -223,7 +223,7 @@
     },
     {
       "id": "PR-009",
-      "problem": "Policy Cashless Between Fraud Transactions",
+      "problem": "Policy Transactions Traps Nigerians Cashless",
       "category": "security",
       "priority": 0.443,
       "research_tasks": [
@@ -245,7 +245,7 @@
     },
     {
       "id": "PR-018",
-      "problem": "Lagos Break Too Beach Becoming",
+      "problem": "Too Break Beach Expensive Lagos",
       "category": "other",
       "priority": 0.443,
       "research_tasks": [
@@ -267,7 +267,7 @@
     },
     {
       "id": "PR-021",
-      "problem": "Office Appointment Fake Letter Agency",
+      "problem": "Made Office Shares Fake Sgf",
       "category": "security",
       "priority": 0.443,
       "research_tasks": [
@@ -289,7 +289,7 @@
     },
     {
       "id": "PR-016",
-      "problem": "Arcon Fake Facebook Investment Generated",
+      "problem": "Investment Generated Fake Nigerians Arcon",
       "category": "security",
       "priority": 0.438,
       "research_tasks": [
@@ -311,7 +311,7 @@
     },
     {
       "id": "PR-010",
-      "problem": "Fraud Rising Fintechs Tackling Payment",
+      "problem": "Digital Tackling Rising Fintechs Fraud",
       "category": "payments",
       "priority": 0.436,
       "research_tasks": [
@@ -333,7 +333,7 @@
     },
     {
       "id": "PR-011",
-      "problem": "Job Seekers Fraud Stay How",
+      "problem": "Can Safe How Job Rise",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
@@ -355,7 +355,7 @@
     },
     {
       "id": "PR-012",
-      "problem": "Job Scams Market Listings Linkedln",
+      "problem": "Listings Market Linkedln Rise Job",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
@@ -377,7 +377,7 @@
     },
     {
       "id": "PR-013",
-      "problem": "Unemployment Cannot Expert Unemployability Separated",
+      "problem": "Unemployability Unemployment Expert Cannot Separated",
       "category": "jobs",
       "priority": 0.436,
       "research_tasks": [
@@ -399,7 +399,7 @@
     },
     {
       "id": "PR-014",
-      "problem": "Goals Frustrates Weak Transformation Poor",
+      "problem": "Poor Goals Digital Transformation Weak",
       "category": "connectivity",
       "priority": 0.436,
       "research_tasks": [
@@ -421,7 +421,7 @@
     },
     {
       "id": "PR-015",
-      "problem": "Fake Credentials Nation 000 Rise",
+      "problem": "Credentials Fake 000 Rise Certificates",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
