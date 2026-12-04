@@ -1,6 +1,6 @@
 # Problem Radar — Evidence Audit v2
 
-Generated: 2026-12-03T08:19:19.173839+00:00
+Generated: 2026-12-04T15:23:44.594012+00:00
 
 - Raw observations: **727**
 - Audit candidates: **347**
