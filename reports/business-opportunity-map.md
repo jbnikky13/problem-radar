@@ -1,6 +1,6 @@
 # Problem Radar — Business Opportunity Validation Map
 
-Generated: 2026-12-07T20:50:05.890381+00:00
+Generated: 2026-12-07T22:06:26.615924+00:00
 
 Purpose: identify Nigerian problems that warrant direct customer and market validation before capital or significant engineering is committed.
 
