@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:10:20.965188+00:00",
+  "generated_at": "2026-12-13T22:54:56.595129+00:00",
   "status": "recovered_from_committed_cluster_state",
   "canonical_cluster_file": "data/clusters.json",
   "canonical_observation_file": "data/observations.json",
@@ -8,7 +8,7 @@
   "observation_store_count": 727,
   "heartbeat": {
     "status": "complete",
-    "completed_at": "2026-12-12T09:42:21.017471+00:00",
+    "completed_at": "2026-12-13T21:50:19.645665+00:00",
     "total_observations": 727,
     "clusters": 445
   },
