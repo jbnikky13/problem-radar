@@ -1,6 +1,6 @@
 # 🇳🇬 Nigeria Problem Radar — Evidence Intelligence
 
-Generated: `2026-12-20T05:12:51.254426+00:00`
+Generated: `2026-12-20T12:30:59.395742+00:00`
 Research status: **COMPLETE**
 Unique observations collected: **727**
 
