@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T14:53:57.809893+00:00",
+  "generated_at": "2026-12-25T14:50:57.123960+00:00",
   "plans": [
     {
       "id": "PR-001",
-      "problem": "Notice Fake Recruitment Navy 2026",
+      "problem": "Recruitment Notice Navy Fake 2026",
       "category": "security",
       "priority": 0.772,
       "research_tasks": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "PR-002",
-      "problem": "Frsc Over Traffic Nigerians Warns",
+      "problem": "Frsc Traffic Over Nigerians Sms",
       "category": "security",
       "priority": 0.555,
       "research_tasks": [
@@ -91,7 +91,7 @@
     },
     {
       "id": "PR-003",
-      "problem": "Nigerians Fraud Newspapers Punch Unveil",
+      "problem": "Fraud Nigerians Punch Newspapers Police",
       "category": "security",
       "priority": 0.496,
       "research_tasks": [
@@ -113,7 +113,7 @@
     },
     {
       "id": "PR-004",
-      "problem": "Ems Expensive Package Fij Held",
+      "problem": "Ems Expensive Fij Package Months",
       "category": "logistics",
       "priority": 0.496,
       "research_tasks": [
@@ -135,7 +135,7 @@
     },
     {
       "id": "PR-005",
-      "problem": "Suspected Nigerians Alerts Toothpaste Nafdac",
+      "problem": "Suspected Counterfeit Alerts Nigerians Nafdac",
       "category": "payments",
       "priority": 0.496,
       "research_tasks": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "PR-022",
-      "problem": "Mini Gastric Sleeve Bariatric Surgery",
+      "problem": "Sleeve Bypass Surgery Mini Bariatric",
       "category": "housing",
       "priority": 0.459,
       "research_tasks": [
@@ -201,7 +201,7 @@
     },
     {
       "id": "PR-019",
-      "problem": "Revolution Refining Monopoly World Jazeera",
+      "problem": "Refining Revolution Monopoly World Jazeera",
       "category": "other",
       "priority": 0.452,
       "research_tasks": [
@@ -223,7 +223,7 @@
     },
     {
       "id": "PR-009",
-      "problem": "Nigerians Between Failed Transactions Policy",
+      "problem": "Fraud Between Failed Nigerians Traps",
       "category": "security",
       "priority": 0.443,
       "research_tasks": [
@@ -245,7 +245,7 @@
     },
     {
       "id": "PR-018",
-      "problem": "Beach Expensive Break Too Becoming",
+      "problem": "Too Break Becoming Expensive Beach",
       "category": "other",
       "priority": 0.443,
       "research_tasks": [
@@ -267,7 +267,7 @@
     },
     {
       "id": "PR-021",
-      "problem": "Office Shares Agency Fake Appointment",
+      "problem": "Coordinator Made Issued Letter Sgf",
       "category": "security",
       "priority": 0.443,
       "research_tasks": [
@@ -289,7 +289,7 @@
     },
     {
       "id": "PR-016",
-      "problem": "Arcon Nigerians Generated Investment Fake",
+      "problem": "Generated Arcon Nigerians Investment Fake",
       "category": "security",
       "priority": 0.438,
       "research_tasks": [
@@ -311,7 +311,7 @@
     },
     {
       "id": "PR-010",
-      "problem": "Tackling Digital Role Rising Fraud",
+      "problem": "Rising Fintechs Fraud Tackling Payment",
       "category": "payments",
       "priority": 0.436,
       "research_tasks": [
@@ -333,7 +333,7 @@
     },
     {
       "id": "PR-011",
-      "problem": "Seekers Can Safe Rise How",
+      "problem": "Job Recruitment Fraud Can Stay",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
@@ -355,7 +355,7 @@
     },
     {
       "id": "PR-012",
-      "problem": "Rise Hit Scams Linkedln Job",
+      "problem": "Job Scams Hit Market Linkedln",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
@@ -377,7 +377,7 @@
     },
     {
       "id": "PR-013",
-      "problem": "Cannot Separated Unemployment Expert Unemployability",
+      "problem": "Unemployment Cannot Expert Unemployability Separated",
       "category": "jobs",
       "priority": 0.436,
       "research_tasks": [
@@ -399,7 +399,7 @@
     },
     {
       "id": "PR-014",
-      "problem": "Poor Weak Digital Transformation Goals",
+      "problem": "Goals Connectivity Poor Weak Internet",
       "category": "connectivity",
       "priority": 0.436,
       "research_tasks": [
@@ -421,7 +421,7 @@
     },
     {
       "id": "PR-015",
-      "problem": "000 Credentials Rise Fake Certificates",
+      "problem": "000 Certificates Credentials Fake Rise",
       "category": "security",
       "priority": 0.436,
       "research_tasks": [
