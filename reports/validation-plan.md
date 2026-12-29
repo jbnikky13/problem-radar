@@ -1,10 +1,10 @@
 # Problem Radar — Validation Plan
 
-Generated: 2026-12-28T19:24:34.572074+00:00
+Generated: 2026-12-29T15:50:01.804374+00:00
 
 The goal is to validate a business, not merely rank complaints.
 
-## PR-001 — Recruitment Fake Navy Notice 2026
+## PR-001 — Navy Recruitment Notice Fake 2026
 Priority signal: **0.772**
 
 ### Research tasks
@@ -25,7 +25,7 @@ Priority signal: **0.772**
 
 ---
 
-## PR-002 — Traffic Over Frsc Offence Fake
+## PR-002 — Frsc Over Traffic Offence Sms
 Priority signal: **0.555**
 
 ### Research tasks
@@ -67,7 +67,7 @@ Priority signal: **0.516**
 
 ---
 
-## PR-006 — Story Honduras British
+## PR-006 — Honduras British Story
 Priority signal: **0.512**
 
 ### Research tasks
@@ -88,7 +88,7 @@ Priority signal: **0.512**
 
 ---
 
-## PR-003 — Nigerians Fraud Punch Newspapers App
+## PR-003 — Fraud Nigerians Newspapers Punch App
 Priority signal: **0.496**
 
 ### Research tasks
@@ -109,7 +109,7 @@ Priority signal: **0.496**
 
 ---
 
-## PR-004 — Package Fij Expensive Ems Story
+## PR-004 — Ems Fij Package Expensive Held
 Priority signal: **0.496**
 
 ### Research tasks
@@ -130,7 +130,7 @@ Priority signal: **0.496**
 
 ---
 
-## PR-005 — Nafdac Suspected Nigerians Toothpaste Counterfeit
+## PR-005 — Suspected Counterfeit Nafdac Toothpaste Alerts
 Priority signal: **0.496**
 
 ### Research tasks
@@ -151,7 +151,7 @@ Priority signal: **0.496**
 
 ---
 
-## PR-022 — Considering Bypass Bariatric Sleeve Gastric
+## PR-022 — Gastric Considering Mini Surgery Sleeve
 Priority signal: **0.459**
 
 ### Research tasks
@@ -193,7 +193,7 @@ Priority signal: **0.452**
 
 ---
 
-## PR-019 — Revolution Refining Monopoly World Jazeera
+## PR-019 — Monopoly Refining Revolution World Jazeera
 Priority signal: **0.452**
 
 ### Research tasks
@@ -214,7 +214,7 @@ Priority signal: **0.452**
 
 ---
 
-## PR-009 — Transactions Policy Nigerians Between Cashless
+## PR-009 — Cashless Fraud Transactions Policy Failed
 Priority signal: **0.443**
 
 ### Research tasks
@@ -235,7 +235,7 @@ Priority signal: **0.443**
 
 ---
 
-## PR-018 — Expensive Beach Lagos Becoming Break
+## PR-018 — Becoming Beach Lagos Expensive Break
 Priority signal: **0.443**
 
 ### Research tasks
@@ -256,7 +256,7 @@ Priority signal: **0.443**
 
 ---
 
-## PR-021 — Fake Made Agency Sgf Office
+## PR-021 — Appointment Shares Agency Issued Made
 Priority signal: **0.443**
 
 ### Research tasks
@@ -277,7 +277,7 @@ Priority signal: **0.443**
 
 ---
 
-## PR-016 — Fake Arcon Investment Nigerians Generated
+## PR-016 — Generated Facebook Arcon Investment Fake
 Priority signal: **0.438**
 
 ### Research tasks
@@ -298,7 +298,7 @@ Priority signal: **0.438**
 
 ---
 
-## PR-010 — Tackling Challenges Role Payment Rising
+## PR-010 — Challenges Fraud Payment Tackling Fintechs
 Priority signal: **0.436**
 
 ### Research tasks
@@ -319,7 +319,7 @@ Priority signal: **0.436**
 
 ---
 
-## PR-011 — Job Seekers Rise Can Stay
+## PR-011 — Safe Rise Fraud Seekers Recruitment
 Priority signal: **0.436**
 
 ### Research tasks
@@ -340,7 +340,7 @@ Priority signal: **0.436**
 
 ---
 
-## PR-012 — Job Rise Market Hit Ghost
+## PR-012 — Hit Rise Listings Linkedln Job
 Priority signal: **0.436**
 
 ### Research tasks
@@ -361,7 +361,7 @@ Priority signal: **0.436**
 
 ---
 
-## PR-013 — Separated Unemployability Cannot Unemployment Expert
+## PR-013 — Expert Unemployability Cannot Unemployment Separated
 Priority signal: **0.436**
 
 ### Research tasks
@@ -382,7 +382,7 @@ Priority signal: **0.436**
 
 ---
 
-## PR-014 — Transformation Internet Frustrates Poor Weak
+## PR-014 — Transformation Internet Frustrates Weak Connectivity
 Priority signal: **0.436**
 
 ### Research tasks
@@ -403,7 +403,7 @@ Priority signal: **0.436**
 
 ---
 
-## PR-015 — Rise Fake Nation Certificates 000
+## PR-015 — 000 Rise Certificates Credentials Nation
 Priority signal: **0.436**
 
 ### Research tasks
